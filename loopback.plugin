@@ -1,7 +1,8 @@
 #!name=本機回環 10.7.0.1
 #!desc=配置 [General] 中添加參數 include-tun，與 bypass-tun 作用相反：讓指定 IPv4 網段進入 Loon 的 TUN。僅適用於仍支援 IP Rewrite 的 Loon 版本（如 TestFlight 3.5.4 (1027) 或更早），正式版 3.5.4 已刪除 IP Rewrite，導入也無法回環。
-#!author=Muse
-#!homepage=https://nsloon.app/docs/General/#include-tun
+#!author=餅餅
+#!icon=https://github.com/Tangguoo.png
+#!homepage=https://github.com/Tangguoo/loon-plugins
 
 [General]
 include-tun = 10.7.0.1/32
