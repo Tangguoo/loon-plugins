@@ -36,6 +36,8 @@ https://raw.githubusercontent.com/Tangguoo/loon-plugins/main/loopback.plugin
 4. Enable **本機回環 10.7.0.1** in the plugin list.
 5. Keep Loon connected and the phone on Wi-Fi / local network, then refresh your sideloaded apps (for example SideStore → My Apps → Refresh All). Success means the remaining days go back to 7.
 
+<!-- -->
+
 1. 複製上面的訂閱連結。
 2. 打開 **Loon** → **配置** → **插件**。
 3. 點右上角 **+**，貼上連結。
